@@ -73,4 +73,8 @@ public class BasicTemplateController extends ConnectorControllerBase {
         return connectorMessage;
 
     }
+    @GetMapping("/test")
+    public String Getall() {
+        return " Site working";
+    }
 }
