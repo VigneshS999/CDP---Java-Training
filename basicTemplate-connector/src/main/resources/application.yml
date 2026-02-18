@@ -1,0 +1,33 @@
+# ─────────────────────────────────────────────────────────────────
+# application.yml - Main Configuration File
+# This is the Java equivalent of appsettings.json in .NET
+# ─────────────────────────────────────────────────────────────────
+
+# Server Configuration
+server:
+  port: 9000
+  servlet:
+    context-path: /
+
+# Spring Application Configuration
+spring:
+  application:
+    name: basictemplate-connector
+
+# Claysys Resort API Configuration
+claysys:
+  resort:
+    api:
+      base-url: https://devclaysysresortapi.claysys.org
+      api-key: ${RESORT_API_KEY:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjaWQiOiJkZjYzOWUyNS03NWJiLTRlNDAtYjM1Yi1hZTdhOTlhMDNiYmYiLCJzdWIiOiJ2aWduZXNoLnMiLCJlbWFpbCI6InZpZ25lc2gucyIsImp0aSI6IjdiOTlmZWE0LTVkZWUtNDA1Mi1hZGEyLWE2ZDllMjYyMzkyYSIsIm5iZiI6MTc3MTQyMzk5NSwiZXhwIjoxNzcxNDgzOTk1LCJpYXQiOjE3NzE0MjM5OTUsImlzcyI6Imh0dHBzOi8vZGV2Y2xheXN5c3Jlc29ydGFwaS5jbGF5c3lzLm9yZyIsImF1ZCI6Imh0dHBzOi8vZGV2Y2xheXN5c3Jlc29ydGFwaS5jbGF5c3lzLm9yZyJ9.bwNVPorNLSMYcU7qCLIplyy7UIS6tcM7kk0URYOxXuk}
+      connect-timeout: 30
+      read-timeout: 30
+
+# Logging Configuration
+logging:
+  level:
+    root: INFO
+    coop.constellation.connectorservices.basictemplate: DEBUG
+    org.springframework.web: DEBUG
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} - %msg%n"

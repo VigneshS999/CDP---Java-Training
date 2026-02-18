@@ -49,7 +49,7 @@ This sample is meant to provide a starting point for making your first connector
   ```
    {
      "method": "POST",
-     "url": "http://docker.prodadp.cdp-web.com:8080/externalConnector/demoatmfinder/1.0/getatmlist",
+     "url": "http://docker.prodadp.cdp-web.com:9000/externalConnector/demoatmfinder/1.0/getatmlist",
      "json": true,
      "headers": {
          "content-type": "application/json"
